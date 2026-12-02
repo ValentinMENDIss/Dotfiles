@@ -1,6 +1,4 @@
 hardware-configuration.nix
-modules/nextcloud
+secrets/
 
-extraServices/containers/immich/library
-extraServices/containers/immich/postgres
-extraServices/containers/uptime-kuma/uptime-kuma-data
+**/.DS_Store
